@@ -1,4 +1,4 @@
-# Sift
+# Exa-replica-1
 
 Open-source, self-hosted, Exa-type search replica: **MCP + HTTP** (`/search`,
 `/contents`) over a full pipeline (acquisition → parse → embed → index → serve).
